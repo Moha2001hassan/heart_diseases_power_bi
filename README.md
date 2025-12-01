@@ -2,6 +2,8 @@
 
 This project is my **Power BI data analysis project**, where I analyzed a large U.S. public health dataset containing **309K+ individuals** and built an interactive dashboard to explore health indicators, lifestyle habits, and chronic disease risk factors.
 
+Dataset: https://www.kaggle.com/datasets/kamilpytlak/personal-key-indicators-of-heart-disease
+
 ---
 
 ## 📁 Project Overview
